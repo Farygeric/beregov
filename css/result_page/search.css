@@ -1,0 +1,55 @@
+.search{
+    width: 52%;
+    border-bottom: 1px solid black;
+    margin-bottom: 81px;
+}
+
+.search__form{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.search__lable-text {
+  position: absolute;
+  font-size: 32px;
+  color: black;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.search__input-wrapper {
+
+  position: relative;
+}
+
+.search__input {
+  font-size: 32px;
+  height: 3vw;
+  color: black;
+  padding-right: 50px; 
+}
+
+@media (max-width: 900px) {
+
+
+  .search__input {
+      font-size: 24px;
+      height: 40px;
+      padding-right: 40px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .search {
+      width: 90%;
+  }
+
+  .search__input {
+      font-size: 16px;
+      height: 40px;
+      padding-right: 40px;
+  }
+}

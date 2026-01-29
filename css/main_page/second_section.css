@@ -1,0 +1,139 @@
+.second-section{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 68px;
+    padding-top: 59px;
+    padding-bottom: 53px;
+}
+
+.second-section__header{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header-text__main{
+    color: #2B5A3F;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.header-text__text{
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.second-section__main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 39px;
+}
+
+.second-section__first-text{
+    text-align: center;
+    color: black;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.second-section__second-text{
+    color: #FF7D7D;
+    font-size: 24px;
+    font-weight: lighter;
+}
+
+@media (max-width: 900px) {
+    .header-text__main {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .header-text__text {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .second-section__first-text {
+        font-size: 18px;
+        padding: 0 20px;
+    }
+
+    .second-section__second-text {
+        font-size: 20px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .second-section {
+        gap: 40px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+}
+
+@media (max-width: 550px) {
+    .header-text__main {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .header-text__text {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .second-section__first-text {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .second-section__second-text {
+        font-size: 18px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .second-section {
+        gap: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .header-text__main {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .header-text__text {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .second-section__first-text {
+        font-size: 14px;
+        line-height: 1.4;
+        padding: 0 10px;
+    }
+
+    .second-section__second-text {
+        font-size: 14px;
+        line-height: 1.4;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .second-section {
+        gap: 25px;
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+}

@@ -1,0 +1,150 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: repeat(3, 1fr);    
+    gap: 50px; 
+    max-width: 1140px;
+    align-self: center;
+}
+
+.card{
+    width: 200px;
+    height: 400px;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card__img{
+    height: 72%;
+    width: 100%;
+}
+
+.card__footer{
+    background-color: #595959;
+    height: 23%;
+    text-align: center;
+    padding-top: 2%;
+    display: flex;
+    justify-content: center;
+}
+
+.card__text{
+    border-top: 2px solid black;
+    font-size: 20px;
+    width: 80%;
+}
+
+.more__button{
+    margin: 50px;
+    display: inline-block;
+    padding: 15px 60px;
+    background-color: #000000d6;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px; 
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.more__button:hover {
+    background-color: #000000;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .grid-container {
+        gap: 40px;
+        max-width: 100%;
+        grid-template-columns: repeat(2, 1fr); 
+        grid-template-rows: auto;
+    }
+
+    .card {
+        width: 180px;
+        height: 360px;
+    }
+
+    .card__footer {
+        height: 25%;
+    }
+
+    .card__text {
+        font-size: 18px;
+        width: 85%;
+    }
+
+    .more__button {
+        margin: 40px;
+        padding: 12px 50px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .grid-container {
+        gap: 30px;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .card {
+        width: 220px;
+        height: 320px;
+        margin: 0 auto; 
+    }
+
+    .card__footer {
+        height: 28%;
+    }
+
+    .card__text {
+        font-size: 16px;
+        width: 90%;
+    }
+
+    .more__button {
+        margin: 30px auto;
+        padding: 10px 40px;
+        font-size: 18px;
+        display: block;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .grid-container {
+        gap: 20px;
+        grid-template-columns: 1fr; 
+        grid-template-rows: auto;
+        padding: 0 10px;
+    }
+
+    .card {
+        width: 180px;
+        height: 280px;
+        margin: 0 auto;
+    }
+
+    .card__footer {
+        height: 30%;
+    }
+
+    .card__text {
+        font-size: 14px;
+        width: 95%;
+    }
+
+    .more__button {
+        margin: 20px auto;
+        padding: 8px 30px;
+        font-size: 16px;
+        display: block;
+        text-align: center;
+    }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/hero_page/source.css">
+    <script src="./js/hero_data_load.js" defer></script>
+    <script src="./js/burger_menu.js"></script>
+    <title>Страница героя</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <img src="./img/logo.svg" alt="Зелёный полк" class="header__logo">
+            
+            <button class="burger-menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="mobileNav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="./index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item"><a href="./add_hero.html" class="nav__link">Увековечить Героя</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item"><a href="./result.html" class="nav__link">Поиск Героя</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item">
+                        <a href="https://xn--e1aaekfdcokj4k.xn--p1ai" class="nav__link">О нас</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="case-section">
+        <img id="hero-photo" class="case__img" src="" alt="Фото героя">
+        <div class="case__right-section">
+            <h1 class="case__main">Личное дело</h1>
+            <div class="case-data">
+                <div class="data__items">
+                    <div class="data__section">
+                        <div class="data__item">
+                            <h3 id="surname" class="item__data"></h3>
+                            <h4 class="item__help">(Фамилия)</h4>
+                        </div>
+                        <div class="data__item">
+                            <h3 id="name" class="item__data"></h3>
+                            <h4 class="item__help">(Имя)</h4>
+                        </div>
+                        <div class="data__item">
+                            <h3 id="patronymic" class="item__data"></h3>
+                            <h4 class="item__help">(Отчество)</h4>
+                        </div>
+                    </div>
+                    <div class="data__section">
+                        <div class="data__item">
+                            <h3 id="rank" class="item__data"></h3>
+                            <h4 class="item__help">(Звание)</h4>
+                        </div>
+                        <div class="data__item">
+                            <h3 id="birthDate" class="item__data"></h3>
+                            <h4 class="item__help">(Дата рождения)</h4>
+                        </div>
+                        <div class="data__item">
+                            <h3 id="deathDate" class="item__data"></h3>
+                            <h4 class="item__help">(Дата смерти)</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="data__item">
+                    <h3 id="birthPlace" class="item__data"></h3>
+                    <h4 class="item__help">(Место рождения)</h4>
+                </div>
+                <div class="data__item">
+                    <h3 id="servicePlace" class="item__data"></h3>
+                    <h4 class="item__help">(Место службы)</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-section">
+        <h2 class="text-section__main">Военный путь</h2>
+        <h4 id="militaryPath" class="text-section__text"></h4>
+    </div>
+
+    <div class="text-section">
+        <h2 class="text-section__main">Награды</h2>
+        <h4 id="awards" class="text-section__text"></h4>
+    </div>
+
+    <div class="text-section">
+        <h2 class="text-section__main">Подвиги и заслуги</h2>
+        <h4 id="achievements" class="text-section__text"></h4>
+    </div>
+
+    <div class="tree-section">
+        <div class="tree__left-section">
+            <div class="data__item">
+                <h3 id="treePlace" class="item__data"></h3>
+                <h4 class="item__help">(Место высадки)</h4>
+            </div>
+            <div class="tree__data">
+                <div class="data__item">
+                    <h3 id="tree" class="item__data"></h3>
+                    <h4 class="item__help">(Дерево)</h4>
+                </div>
+                <div class="data__item">
+                    <h3 id="coordinates" class="item__data"></h3>
+                    <h4 class="item__help">(Координаты)</h4>
+                </div>
+            </div>
+            <div class="data__item">
+                <h3 id="initiative" class="item__data"></h3>
+                <h4 class="item__help">(Инициатива высадки)</h4>
+            </div>
+        </div>
+        <div class="tree-video">
+            <h4 class="tree-video__text">Видео ролик с посадкой дерева</h4>
+            <iframe id="videoLink"
+                src=""
+                width="570"
+                height="300"
+                style="border: none; border-radius: 12px;">
+            </iframe>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer__left">
+                <img src="./img/logo.svg" class="footer__logo" alt="Лого">
+                <a href="https://xn--e1aaekfdcokj4k.xn--p1ai" 
+                class="footer__src">О нас</a>
+            </div>
+            <div class="footer__source">
+                <div class="media">
+                    <a href="https://t.me/zelenyipolk">
+                        <img src="./img/tg.png" alt="tg" class="media__logo">
+                    </a>    
+                    <a href="https://vk.com/zelenyipolk">
+                        <img src="./img/vk.png" alt="vk" class="media__logo">
+                    </a> 
+                    <a href="https://rutube.ru/channel/30980843/">
+                        <img src="./img/rutubeW.svg" alt="rutube" class="media__logo">
+                    </a> 
+                </div>
+                <a href="mailto:zeleniypolk@rambler.ru" class="rambler">
+                    ✉ zeleniypolk@rambler.ru
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

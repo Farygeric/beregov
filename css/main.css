@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #FFF9F0;
+    color: white;
+    min-height: 100vh;
+    max-width: 1440px;
+    width: 100vw;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    margin: 0 auto;
+}

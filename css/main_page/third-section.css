@@ -1,0 +1,274 @@
+.third-section{
+    width: 92%;
+    max-width: 1330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px solid black;
+}
+
+.search{
+    width: 52%;
+    border-bottom: 1px solid black;
+    margin-bottom: 81px;
+}
+
+.search__form{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.search__lable-text {
+    position: absolute;
+    font-size: 32px;
+    color: black;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.search__input-wrapper {
+    position: relative;
+}
+
+.search__input {
+    width: 100%;
+    font-size: 32px;
+    height: 3vw;
+    color: black;
+    padding-right: 50px;
+}
+
+.slider{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.slider__main{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.cards-wrapper {
+    overflow: hidden;
+    width: calc(200px * 3 + 70px * 2);
+}
+
+.cards-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+
+.cards-container {
+    display: flex;
+    gap: 70px;
+    transition: transform 0.5s ease-in-out;
+    will-change: transform;
+}
+
+.card{
+    width: 26%;
+    height: auto;
+    transition: all 0.3s ease;
+    color: white;
+    flex-shrink: 0;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card__img{
+    height: 72%;
+    width: 100%;
+}
+
+.card__footer{
+    background-color: #595959;
+    height: 23%;
+    text-align: center;
+    padding-top: 2%;
+    display: flex;
+    justify-content: center;
+}
+
+.card__text{
+    border-top: 2px solid black;
+    font-size: 20px;
+    width: 80%;
+}
+
+.circle-section{
+    display: flex;
+    flex-direction: row;
+    gap: 58px;
+    justify-content: center;
+    padding-bottom: 17px;
+    border-bottom: 2px solid black;
+}
+
+.circle {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #D9D9D9;
+}
+
+.circle__main{
+    background-color: black;
+}
+
+.slider__img{
+    width: 70px;
+    height: 70px;
+}
+
+.slider__add-hero{
+    margin: 50px 0;
+    display: inline-block;
+    padding: 29px 103px;
+    background-color: #000000d6;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.slider__add-hero:hover {
+    background-color: #000000;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .search{
+        width: auto;
+        margin-bottom: 40px;
+    }
+    .search__input{
+        height: 5%;
+        width: 100%;
+        padding: 0;
+        font-size: 24px;
+    }
+    .circle-section {
+        display: none;
+    }
+
+    .cards-section {
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .cards-wrapper {
+        width: 70%;
+        max-width: 400px; 
+        overflow: hidden; 
+    }
+
+    .cards-container {
+        gap: 20px;
+        padding: 0;
+    }
+
+    .card {
+        width: 47%; 
+        height: 350px;
+    }
+
+    .card__footer {
+        height: 28%;
+    }
+
+    .card__text {
+        font-size: 18px;
+    }
+
+    .slider__img{
+        height: 35px;
+        width: auto;
+    }
+
+    .slider__add-hero{
+        font-size: 18px;
+        padding: 25px 50px;
+    }
+}
+
+@media (max-width: 550px){
+    .slider__add-hero{
+        font-size: 16px;
+        padding: 20px 40px;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav__list {
+        gap: 10px;
+    }
+
+    .header-text__main {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .header-text__text {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .second-section__first-text,
+    .second-section__second-text {
+        font-size: 16px;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .search {
+        width: auto;
+        margin-bottom: 30px;
+    }
+
+
+    .search__input {
+        height: 10%;
+        font-size: 18px;
+        height: 40px;
+    }
+    
+    .cards-container{
+        padding: 0;
+        gap: 10px;
+    }
+
+    .cards-wrapper{
+        width: 70%;
+        max-width: 300px;
+    }
+
+    .card {
+        width: 48%;
+        height: auto;
+    }
+
+    .cards-section{
+        gap: 10px;
+    }
+
+    .slider__img{
+        width: 20px;
+        height: 20px;
+    }
+
+    .card__text {
+        font-size: 14px;
+    }
+}

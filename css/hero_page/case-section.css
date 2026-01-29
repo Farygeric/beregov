@@ -1,0 +1,127 @@
+.case-section{
+    padding-top: 63px;
+    width: 80%;
+    max-width: 1440px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.case__img{
+    width: 350px;
+    height: 550px;
+}
+
+.case__right-section{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+}
+
+.case__main{
+    font-size: 64px;
+    font-weight: bold;
+}
+
+.case-data{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.data__items{
+    display: flex;
+    gap: 100px;
+}
+
+.data__section{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.data__item{
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 15px;
+}
+
+.item__data{
+    border-bottom: 1px solid black;
+    font-size: 24px;
+}
+
+@media (max-width: 900px){
+    .case-section{
+        justify-content: space-around;
+        gap: 30px;
+        padding-top: 40px;
+    }
+    .case__img{
+        width: 250px;
+        height: 400px;
+        margin-left: 0;
+    }
+    .case__right-section{
+        gap: 30px;
+        margin-right: 0;
+    }
+    .case__main{
+        font-size: 28px;
+    }
+    .data__items{
+        gap: 20px;
+    }
+    .item__data{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 550px){
+    .case-section{
+        flex-direction: column;
+        padding-top: 20px;
+        gap: 20px;
+    }
+    .case__img{
+        width: 200px;
+        height: 320px;
+    }
+    .case__right-section{
+        gap: 10px;
+    }
+    .case__main{
+        font-size: 24px;
+    }
+    .data__items{
+        gap: 10px;
+    }
+    .item__data{
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 400px){
+    .case__main{
+        font-size: 28px;
+    }
+    .case__img{
+        width: 160px;
+        height: 250px;
+    }
+    .data__items{
+        gap: 15px;
+    }
+    .item__data{
+        font-size: 14px;
+    }
+}

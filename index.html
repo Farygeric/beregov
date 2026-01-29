@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зелёный Полк</title>
+    <link rel="stylesheet" href="./css/main_page/source.css">
+    <script src="./js/slider.js" defer></script>
+    <script src="./js/search_logic.js" defer></script>
+    <script src="./js/burger_menu.js"></script>
+
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <img src="./img/logo.svg" alt="Зелёный полк" class="header__logo">
+            
+            <button class="burger-menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="mobileNav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="./index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item"><a href="./add_hero.html" class="nav__link">Увековечить Героя</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item"><a href="./result.html" class="nav__link">Поиск Героя</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item">
+                        <a href="https://xn--e1aaekfdcokj4k.xn--p1ai" class="nav__link">О нас</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="second-section">
+        <div class="second-section__header">
+            <h1 class="header-text__main">ЗЕЛЁНЫЙ ПОЛК</h1>
+            <h3 class="header-text__text">МЕЖРЕГИОНАЛЬНОЕ ОБЩЕСТВЕННОЕ ДВИЖЕНИЕ</h3>
+        </div>
+        <div class="second-section__main">
+            <h2 class="second-section__first-text">СОДЕЙСТВИЯ УВЕКОВЕЧЕНИЮ ПАМЯТИ ПОГИБШИХ <br> ЗАЩИТНИКОВ ОТЕЧЕСТВА И РАЗВИТИЮ <br> ГРАЖДАНСКО-ПАТРИОТИЧЕСКОГО ВОСПИТАНИЯ</h2>
+            <img src="./img/Деревья.svg" class="second-section__main-img" alt="Деревья">
+            <h3 class="second-section__second-text">ЗДЕСЬ ВРОСШИЕ В ЗЕМЛЮ ГЕРОИ СТОЯТ, ИХ ЛОЗУНГ НАВЕКИ: "НИ ШАГУ НАЗАД!"</h3>
+        </div>
+    </div>
+    <div class="third-section">
+        <hr class="hr">
+        <div class="search">
+            <div class="search__form">
+                <label for="search" class="search__lable-text">Поиск героя</label>
+                <div class="search__input-wrapper">
+                    <input class="search__input" name="search" type="text" id="search">
+                </div>
+            </div>
+        </div>
+        <div class="slider">
+            <div class="slider__main">
+                <div class="cards-section">
+                <img src="./img/Стрелочка.svg" class="slider__img" id="prevBtn" alt="Стрелка влево">
+
+                <div class="cards-wrapper">
+                    <div id="cards-container" class="cards-container">
+
+                    </div>
+                </div>
+
+                <img src="./img/Стрелочка(право).svg" class="slider__img" id="nextBtn" alt="Стрелка вправо">
+                </div>
+                <div class="circle-section">
+                    <div class="circle circle__main"></div>
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+
+        <a href="./add_hero.html" class="slider__add-hero">Добавить Героя</a>
+    </div>
+    <div class="footer">
+        <div class="footer-container">
+
+            <div class="footer__left">
+                <img src="./img/logo.svg" class="footer__logo" alt="Лого">
+                <a href="https://xn--e1aaekfdcokj4k.xn--p1ai" 
+                class="footer__src">О нас</a>
+            </div>
+            <div class="footer__source">
+                <div class="media">
+                    <a href="https://t.me/zelenyipolk">
+                        <img src="./img/tg.png" alt="tg" class="media__logo">
+                    </a>    
+                    <a href="https://vk.com/zelenyipolk">
+                        <img src="./img/vk.png" alt="vk" class="media__logo">
+                    </a> 
+                    <a href="https://rutube.ru/channel/30980843/">
+                        <img src="./img/rutubeW.svg" alt="rutube" class="media__logo">
+                    </a> 
+                </div>
+                <a href="mailto:zeleniypolk@rambler.ru" class="rambler">
+                    ✉ zeleniypolk@rambler.ru
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

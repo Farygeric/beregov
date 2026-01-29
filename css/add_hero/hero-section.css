@@ -1,0 +1,469 @@
+.toast {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    z-index: 1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    max-width: 90%;
+    text-align: center;
+}
+
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    margin: 70px 0;
+    width: 100%;
+    max-width: 900px;
+}
+
+.hero-section h1{
+    font-size: 48px;
+    margin-bottom: 50px;
+}
+
+.hero__form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-hight__section{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 30px;
+}
+
+.hero-hight__section h2{
+    font-size: 36px;
+}
+
+.select-container {
+    position: relative;
+    width: 100%;
+    display: inline-block;
+}
+
+.military__select {
+    width: 100%;
+    padding: 12px 40px 12px 0;
+    border-bottom: 2px solid #000000;
+    border-right: 5px solid #000000;
+    font-size: 16px;
+    color: #000000;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.select-arrow {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    pointer-events: none;
+    transition: transform 0.3s ease;
+}
+
+.military__select:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+.select-arrow.rotated {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.underline-input::placeholder {
+    color: #000000;      
+    position: relative;
+}
+
+
+.underline-input {
+    border: none;
+    border-bottom: 2px solid #000000;
+    outline: none;
+    padding: 8px 4px;
+    font-size: 24px;
+    transition: border-color 0.3s;
+    width: 100%;
+}
+
+
+.form-field {
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form__label{
+    padding-bottom: 20px;
+    font-size: 24px;
+    color: black;
+}
+
+.submit-btn {
+    margin-top: 50px;
+    background: #000000d6;
+    border: none;
+    padding: 20px 40px;
+    color: #fff;
+    font-size: 24px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #000000;
+    transform: translateY(-2px);
+}
+
+
+input[type="file"]::-webkit-file-upload-button {
+    background: #3498db;
+    border: none;
+    padding: 6px 12px;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+    background: #2980b9;
+}
+
+.form__triple-groups{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+.form__group{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+}
+
+.file-upload {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+
+
+.file-upload input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.file-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #000;
+    padding: 8px 4px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #666;
+    transition: border-color 0.3s;
+}
+
+.file-label.error{
+    border-bottom: 5px solid red;
+}
+
+.file-label:hover {
+    border-bottom-color: #3498db;
+}
+
+.file-placeholder {
+    pointer-events: none;
+}
+
+.file-icon {
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+
+.user-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+.user-section h3{
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        margin: 50px 0;
+        padding: 0 40px;
+        max-width: 100%;
+    }
+
+    .hero-section h1 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .hero-hight__section {
+        gap: 20px;
+    }
+
+    .hero-hight__section h2 {
+        font-size: 20px;
+    }
+
+    .military__select {
+        padding: 10px 35px 10px 0;
+        font-size: 14px;
+    }
+
+    .select-arrow {
+        width: 14px;
+        height: 14px;
+        right: 10px;
+    }
+
+    .underline-input {
+        padding: 6px 3px;
+        font-size: 18px;
+    }
+
+    .form-field {
+        margin-bottom: 15px;
+    }
+
+    .form__label {
+        padding-bottom: 15px;
+        font-size: 18px;
+    }
+
+    .submit-btn {
+        margin-top: 40px;
+        padding: 16px 32px;
+        font-size: 18px;
+        border-radius: 10px;
+    }
+
+    input[type="file"]::-webkit-file-upload-button {
+        padding: 5px 10px;
+        font-size: 12px;
+        border-radius: 5px;
+    }
+
+    .form__triple-groups {
+        gap: 70px;
+    }
+
+    .form__group {
+        gap: 20px;
+    }
+
+    .file-label {
+        padding: 6px 3px;
+        font-size: 14px;
+    }
+
+    .file-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .user-section {
+        margin-top: 70px;
+    }
+
+    .user-section h3 {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero-section h1 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .hero-hight__section h2 {
+        font-size: 20px;
+    }
+
+    .military__select {
+        padding: 8px 30px 8px 0;
+        font-size: 12px;
+    }
+
+    .select-arrow {
+        width: 12px;
+        height: 12px;
+        right: 8px;
+    }
+
+    .underline-input {
+        padding: 5px 2px;
+        font-size: 18px;
+    }
+
+    .form-field {
+        margin-bottom: 12px;
+    }
+
+    .form__label {
+        padding-bottom: 12px;
+        font-size: 18px;
+    }
+
+    .submit-btn {
+        margin-top: 30px;
+        padding: 14px 28px;
+        font-size: 18px;
+        border-radius: 8px;
+    }
+
+    input[type="file"]::-webkit-file-upload-button {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+
+    .form__triple-groups {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .form__group {
+        gap: 15px;
+    }
+
+    .file-label {
+        padding: 5px 2px;
+        font-size: 12px;
+    }
+
+    .file-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .user-section {
+        margin-top: 50px;
+    }
+
+    .user-section h3 {
+        font-size: 18px;
+        margin-bottom: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-section h1 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .hero-hight__section h2 {
+        font-size: 20px;
+    }
+
+    .military__select {
+        padding: 6px 25px 6px 0;
+        font-size: 10px;
+    }
+
+    .select-arrow {
+        width: 10px;
+        height: 10px;
+        right: 6px;
+    }
+
+    .underline-input {
+        padding: 4px 2px;
+        font-size: 16px;
+    }
+
+    .form-field {
+        margin-bottom: 10px;
+    }
+
+    .form__label {
+        padding-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .submit-btn {
+        margin-top: 25px;
+        padding: 12px 24px;
+        font-size: 16px;
+        border-radius: 6px;
+    }
+
+    input[type="file"]::-webkit-file-upload-button {
+        padding: 3px 6px;
+        font-size: 10px;
+    }
+
+    .form__triple-groups {
+        gap: 20px;
+    }
+
+    .form__group {
+        gap: 10px;
+    }
+
+    .file-label {
+        padding: 4px 2px;
+        font-size: 10px;
+    }
+
+    .file-icon {
+        width: 14px;
+        height: 14px;
+    }
+
+    .user-section {
+        margin-top: 30px;
+    }
+
+    .user-section h3 {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+}

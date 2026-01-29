@@ -1,0 +1,168 @@
+.footer{
+    width: 100vw;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    background-color: #1E2B44;
+    justify-content: center;
+}
+
+.footer-container{
+    max-width: 1400px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.footer__left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer__logo{
+    width: 200px;
+    height: 120px;
+}
+
+.footer__src{
+    color: white;
+    border-bottom: 1px solid white;
+    font-size: 28px;
+    font-weight: normal;
+    transition: all 0.3s ease;
+}
+
+.footer__src:hover{
+    transform: translateY(-2px);
+}
+
+.footer__source{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.media{
+    display: flex;
+    gap: 54px;
+}
+
+.media__logo{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    padding: 1px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.media__logo:hover{
+    transform: translateY(-2px);
+}
+
+.rambler {
+    display: inline-block;
+    padding: 12px 24px;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    transition: all 0.3s ease;
+}
+
+.rambler:hover {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .footer {
+        height: auto; 
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .footer__logo{
+        width: 150px;
+        height: 80px;
+    }
+
+    .footer__src {
+        font-size: 22px;
+    }
+
+    .media {
+        gap: 30px;
+    }
+
+    .media__logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .rambler {
+        font-size: 20px;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 550px){
+    .footer {
+        height: auto; 
+        gap: 10px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .footer__logo{
+        width: 100px;
+        height: 60px;
+    }
+
+    .footer__src {
+        font-size: 18px;
+    }
+
+    .media {
+        gap: 15px;
+    }
+
+    .media__logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    .rambler {
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .footer {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer__src {
+        font-size: 20px;
+    }
+
+    .media {
+        gap: 20px;
+    }
+
+    .media__logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .rambler {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/add_hero/source.css">
+    <script src="./js/script.js" defer></script>
+    <script src="./js/add_hero.js" defer></script>
+    <script src="./js/burger_menu.js" defer></script>
+    <title>Увековечить героя</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <img src="./img/logo.svg" alt="Зелёный полк" class="header__logo">
+            
+            <button class="burger-menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="mobileNav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="./index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item"><a href="./add_hero.html" class="nav__link">Увековечить Героя</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item"><a href="./result.html" class="nav__link">Поиск Героя</a></li>
+                    <li class="nav__item--separator"><span class="nav__separator"></span></li>
+                    <li class="nav__item">
+                        <a href="https://xn--e1aaekfdcokj4k.xn--p1ai" class="nav__link">О нас</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero-section">
+        <h1>Заполните анкету героя и ваши данные</h1>
+        <form id="heroForm" class="hero__form">
+            <div class="hero-hight__section">
+                <h2>Данные о герое</h2>
+                <div class="form-field">
+                    <label for="select" class="form__label">Военное участие *</label>
+                    <div class="select-container">
+                        <select class="military__select" id="select" name="military">
+                            <option value="1">Великая отечественная война</option>
+                            <option value="2">Локальные конфликты и контртеррористические операции</option>
+                            <option value="3">Специальная военная операция</option>
+                        </select>
+                        <img src="./img/Стрелочка выбор.svg" class="select-arrow" id="selectArrow" alt="">
+                    </div>
+                </div>
+                
+                <div class="form__triple-groups">
+                    <div class="form__group">
+                        <div class="form-field">
+                            <label class="field__label">Фамилия *</label>
+                            <input type="text" class="underline-input" name="field1">
+                        </div>
+                        <div class="form-field">
+                            <label class="field__label">Имя *</label>
+                            <input type="text" class="underline-input" name="field2">
+                        </div>
+                        <div class="form-field">
+                            <label class="field__label">Отчество *</label>
+                            <input type="text" class="underline-input" name="field3">
+                        </div>
+                    </div>
+                    <div class="form__group">
+                        <div class="form-field">
+                            <label class="field__label">Дата рождения *</label>
+                            <input type="date" class="underline-input" name="field4">
+                        </div>
+                        <div class="form-field">
+                            <label class="field__label">Дата смерти</label>
+                            <input type="date" class="underline-input" name="field5">
+                        </div>
+                        <div class="form-field">
+                            <label class="field__label">Место рождения</label>
+                            <input type="text" class="underline-input" name="field6">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-field">
+                    <label class="field__label">Звание</label>
+                    <input type="text" class="underline-input" name="field7">
+                </div>
+                
+                <div class="form-field">
+                    <label class="field__label">Должность, военная специальность</label>
+                    <input type="text" class="underline-input" name="field8">
+                </div>
+                <div class="form-field">
+                    <label class="field__label">Место службы</label>
+                    <input type="text" class="underline-input" name="field9">
+                </div>
+                <div class="form-field">
+                    <label class="field__label">Военный путь</label>
+                    <input type="text" class="underline-input" name="field10">
+                </div>
+                <div class="form-field">
+                    <label class="field__label">Награды</label>
+                    <input type="text" class="underline-input" name="field11">
+                </div>
+                <div class="form-field">
+                    <label class="field__label">Подвиги и заслуги</label>
+                    <input type="text" class="underline-input" name="field12">
+                </div>
+                <div class="form-field file-upload">
+                    <label for="field13" class="file-label">
+                        <span class="file-placeholder" id="photoLabel">Фотография *</span>
+                        <img src="./img/icons8-link-96 1.svg" alt="upload" class="file-icon">
+                    </label>
+                    <input type="file" id="photo" name="field13" accept="image/*">
+                </div>
+
+            </div>
+
+        <div class="user-section">
+            <h3>Данные о вас</h3>
+            <div class="form__triple-groups">
+                <div class="form__group">
+                    <div class="form-field">
+                        <label class="field__label">Фамилия *</label>
+                        <input type="text" class="underline-input" name="field14">
+                    </div>
+                    <div class="form-field">
+                        <label class="field__label">Имя *</label>
+                        <input type="text" class="underline-input" name="field15">
+                    </div>
+                    <div class="form-field">
+                        <label class="field__label">Отчество *</label>
+                        <input type="text" class="underline-input" name="field16">
+                    </div>
+                </div>
+                <div class="form__group">
+                    <div class="form-field">
+                        <label class="field__label">Степень родства</label>
+                        <input type="text" class="underline-input" name="field17">
+                    </div>
+                    <div class="form-field">
+                        <label class="field__label">Организация</label>
+                        <input type="text" class="underline-input" name="field18">
+                    </div>
+                    <div class="form-field">
+                        <label class="field__label">Телефон</label>
+                        <input type="text" class="underline-input" name="field19">
+                    </div>
+                </div>
+            </div>
+            <div class="form-field">
+                <label class="field__label">Адрес электронной почты *</label>
+                <input type="text" class="underline-input" name="field20">
+            </div>
+        </div>
+
+            <button type="button" id="submitBtn" class="submit-btn">Отправить</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        <div class="footer-container">
+
+            <div class="footer__left">
+                <img src="./img/logo.svg" class="footer__logo" alt="Лого">
+                <a href="https://xn--e1aaekfdcokj4k.xn--p1ai" 
+                class="footer__src">О нас</a>
+            </div>
+            <div class="footer__source">
+                <div class="media">
+                    <a href="https://t.me/zelenyipolk">
+                        <img src="./img/tg.png" alt="tg" class="media__logo">
+                    </a>    
+                    <a href="https://vk.com/zelenyipolk">
+                        <img src="./img/vk.png" alt="vk" class="media__logo">
+                    </a> 
+                    <a href="https://rutube.ru/channel/30980843/">
+                        <img src="./img/rutubeW.svg" alt="rutube" class="media__logo">
+                    </a> 
+                </div>
+                <a href="mailto:zeleniypolk@rambler.ru" class="rambler">
+                    ✉ zeleniypolk@rambler.ru
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+</body>
+</html>
